@@ -1,197 +1,365 @@
 <div align="center">
 
-# -Clash-config
+<img src="https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/assets/image.GIF" width="720" alt="Zika Nexus">
 
-Zika 自维护的 Clash 配置仓库：配置模板 · 去广告模块 · 分流规则集
+![Zika Nexus · Clash 配置中心](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/assets/banner.svg)
 
-适用于 Clash（Project Clash）及其他 mihomo 内核客户端
+![](https://img.shields.io/github/stars/iZikaLi/-Clash-config?color=A16207&style=flat-square) ![](https://img.shields.io/github/forks/iZikaLi/-Clash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/last-commit/iZikaLi/-Clash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/license/iZikaLi/-Clash-config?color=1E293B&style=flat-square)
 
-[🚀 配置](#-配置) · [🧩 模块](#-模块) · [🧭 分流规则集](#-分流规则集) · [📌 更新记录](#-更新记录) · [📖 说明](#-说明)
+Zika 自维护的 Clash 配置模板、分流规则集与去广告模块集合。
 
-</div>
+[🚀 配置](#-配置) · [🚫 去广告](#-去广告) · [🧭 分流规则集](#-分流规则集) · [📌 更新记录](#-更新记录) · [📖 说明](#-说明)
+
+---
 
 ## 🚀 配置
 
-<div align="center">
+| 版本 | 适合谁 | 入口 |
+| --- | --- | --- |
+| 📡 订阅版 | 填入自己的订阅链接，导入即可 | 👉 [**打开文件**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Zika-Network-Clash.yaml) |
+| 🖥️ 手动版 | 导入后添加自己的节点，策略组自动识别 | 👉 [**打开文件**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Zika-Network-Clash-Manual.yaml) |
 
-[**订阅版 Zika-Network-Clash.yaml**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Zika-Network-Clash.yaml)
-把订阅链接换成自己的即可使用，节点随订阅自动更新
+---
 
-[**手动版 Zika-Network-Clash-Manual.yaml**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Zika-Network-Clash-Manual.yaml)
-导入后添加自己的节点，策略组自动识别
+## 🚫 去广告
 
-两份模板均为 follow-rule 防泄漏 DNS 设计，策略组带图标，规则集引用本仓库文件自动更新
+Zika 自维护的去广告模块，按分类折叠，点击分类展开，点「打开模块」直达文件，复制文件链接到 Clash 的「添加模块」里粘贴即可：
 
-</div>
+<details>
+<summary><strong>🎬 视频娱乐（11 个）</strong></summary>
 
-## 🧩 模块
+<br>
 
-<div align="center">
+**哔哩哔哩** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Bilibili-No-Ads-Zika-2026.module)<br>
+Zika Bilibili 去广告：开屏广告、首页推荐广告、首页 Banner、直播间 Banner、商品悬浮窗等
 
-共 33 个去广告模块。点模块名打开模块文件，复制该文件的链接，到 Clash「添加模块」里粘贴即可；带脚本的模块需开启 HTTPS 解密并装好证书
+**🥝 爱奇艺** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/IQiyi-No-Ads.module)<br>
+移除爱奇艺 App 可直接拦截的开屏相关、信息流、贴片、Banner、弹窗及广告请求
 
-[高德地图综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Amap-No-Ads-Zika-2026.module)
+**▶️ 优酷** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Youku-No-Ads.module)<br>
+移除优酷 App 开屏、信息流、贴片、Banner、弹窗及广告资源
 
-[百度网盘综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/BaiduNetDisk-No-Ads-Zika.module)
+**🎬 腾讯视频** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/TencentVideo-No-Ads-Zika.module)<br>
+Zika 自维护的腾讯视频去广告规则
 
-[哔哩哔哩](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Bilibili-No-Ads-Zika-2026.module)
+**🍅 红果短剧** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/RedFruit-No-Ads-Zika-2026.module)<br>
+Zika 自维护的红果短剧广告过滤规则｜开屏、插播、全屏、信息流及广告回传｜2026
 
-[酷安综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Coolapk-No-Ads-Zika-2026.module)
+**🎵 抖音** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douyin-No-Ads-Zika.module)<br>
+Zika 自维护的抖音去广告规则
 
-[豆瓣综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douban-No-Ads-Zika.module)
+**⚡ 快手** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Kuaishou-No-Ads-Zika.module)<br>
+Zika 自维护的快手去广告规则，只拦截明确的广告请求与素材，不影响正常视频与直播
 
-[抖音综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douyin-No-Ads-Zika.module)
+**🐯 虎牙直播** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Huya-No-Ads-Zika-2026.module)<br>
+Zika 自维护的虎牙直播去广告规则，拦截已确认的广告域、广告素材接口与广告监测上报，不处理拉流与业务接口
 
-[斗鱼综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douyu-No-Ads-Zika-2026.module)
+**🐟 斗鱼** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douyu-No-Ads-Zika-2026.module)<br>
+Zika 自维护的斗鱼去广告规则，针对优量汇 SDK 投放通道，不处理斗鱼业务接口
 
-[虎牙直播综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Huya-No-Ads-Zika-2026.module)
+**▶️ YouTube** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/YouTube-No-Ads-Zika-2026.module)<br>
+Zika 自维护的 YouTube 去广告模块：清除播放器、信息流、搜索与 Shorts 中的广告，拦截广告统计回传与 initplayback 广告请求；不隐藏任何按钮，字幕自动译简中，不做域名级拦截
 
-[爱奇艺综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/IQiyi-No-Ads.module)
+**🎮 Twitch** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Twitch-No-Ads-Zika-2026.module)<br>
+Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广告边缘域；直播流内缝合广告网络层不可拦截
 
-[京东综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/JD-No-Opening-Ads.module)
+</details>
 
-[快手综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Kuaishou-No-Ads-Zika.module)
+<details>
+<summary><strong>🎵 音乐（3 个）</strong></summary>
 
-[美团综合去广告](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Meituan-No-Opening-Ads.module)
+<br>
 
-[NGA 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NGA-No-Ads-Zika-2026.module)
+**🎵 网易云音乐** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NeteaseCloudMusic-No-Ads-Zika.module)<br>
+Zika 自维护的网易云音乐广告拦截规则
 
-[网易云音乐综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NeteaseCloudMusic-No-Ads-Zika.module)
+**🥤 汽水音乐** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Qishui-No-Ads-Zika-2026.module)<br>
+Zika 汽水音乐去广告：视频广告、通用广告、广告弹窗、我的页面推广、热门搜索等
 
-[网易新闻综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NeteaseNews-No-Ads-Zika.module)
+**🎧 Spotify** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Spotify-No-Ads-Zika-2026.module)<br>
+Zika 自维护。部分解锁 Premium + 去广告：改写账户属性、过滤信息流广告段、拦截广告投放与追踪接口；音质「超高」不支持
 
-[拼多多综合去广告](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Pinduoduo-No-Ads.module)
+</details>
 
-[汽水音乐](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Qishui-No-Ads-Zika-2026.module)
+<details>
+<summary><strong>💬 社交资讯（13 个）</strong></summary>
 
-[红果短剧综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/RedFruit-No-Ads-Zika-2026.module)
+<br>
 
-[Reddit 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Reddit-No-Ads-Zika-2026.module)
+**📕 小红书** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/XiaoHongShu-No-Ads-Zika-2026.module)<br>
+Zika 自维护的小红书去广告规则｜开屏优先
 
-[Soul 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Soul-No-Ads-Zika-2026.module)
+**🟥 微博** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Weibo-No-Ads-Zika-2026.module)<br>
+Zika 自维护的微博 2026 去广告规则｜开屏优先
 
-[Spotify 部分解锁 Premium + 去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Spotify-No-Ads-Zika-2026.module)
+**🟦 知乎** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Zhihu-No-Ads-Zika-2026.module)<br>
+Zika 自维护的知乎去广告规则｜开屏优先
 
-[淘宝综合去广告](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Taobao-No-Ads.module)
+**📰 今日头条** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Toutiao-No-Ads-Zika.module)<br>
+Zika 自维护的今日头条广告拦截规则
 
-[腾讯视频综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/TencentVideo-No-Ads-Zika.module)
+**📰 网易新闻** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NeteaseNews-No-Ads-Zika.module)<br>
+Zika 自维护的网易新闻去广告规则，只拦截已识别的广告投放请求，不影响新闻与视频内容
 
-[百度贴吧综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Tieba-No-Ads-Zika.module)
+**🏮 百度贴吧** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Tieba-No-Ads-Zika.module)<br>
+Zika 自维护的百度贴吧 2026 去广告规则，优先处理开屏、Feed 广告及明确广告请求
 
-[今日头条综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Toutiao-No-Ads-Zika.module)
+**🎬 豆瓣** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douban-No-Ads-Zika.module)<br>
+Zika 自维护的豆瓣去广告规则，只拦截已确认的广告请求，不影响内容、评论、电影与小组功能
 
-[Twitch 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Twitch-No-Ads-Zika-2026.module)
+**💬 微信** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/WeChat-Zika-2026.module)<br>
+Zika 自维护｜微信朋友圈与小程序广告过滤｜2026
 
-[微信小程序 · 朋友圈去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/WeChat-Zika-2026.module)
+**🆒 酷安** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Coolapk-No-Ads-Zika-2026.module)<br>
+Zika 自维护的酷安去广告规则，只处理联盟 SDK 的广告接口，酷安自有 API 不做处理以免影响功能
 
-[微博综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Weibo-No-Ads-Zika-2026.module)
+**🗡️ NGA** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NGA-No-Ads-Zika-2026.module)<br>
+Zika 自维护的 NGA 去广告规则，只处理已有实证的联盟广告接口，论坛内容域不做处理
 
-[X（Twitter）综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/X-No-Ads-Zika-2026.module)
+**💜 Soul** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Soul-No-Ads-Zika-2026.module)<br>
+Zika 自维护的 Soul 去广告规则，只拦截已确认的自有广告域名与接口，不影响广场、聊天等功能
 
-[小红书综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/XiaoHongShu-No-Ads-Zika-2026.module)
+**𝕏 X** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/X-No-Ads-Zika-2026.module)<br>
+Zika 自维护的 X 去广告规则，仅适用于浏览器 / PWA 打开的 x.com；原生 App 存在证书锁定，对其无效
 
-[YouTube 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/YouTube-No-Ads-Zika-2026.module)
+**👽 Reddit** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Reddit-No-Ads-Zika-2026.module)<br>
+Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推广帖，并拦截第一方追踪上报
 
-[优酷综合去广告](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Youku-No-Ads.module)
+</details>
 
-[知乎综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Zhihu-No-Ads-Zika-2026.module)
+<details>
+<summary><strong>🛒 购物生活（4 个）</strong></summary>
 
-</div>
+<br>
+
+**🍔 美团** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Meituan-No-Opening-Ads.module)<br>
+移除美团 App 开屏、信息流、Banner、弹窗及广告资源
+
+**🛒 京东** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/JD-No-Opening-Ads.module)<br>
+移除京东 App 已确认的广告、开屏及营销请求，尽量避免影响正常功能
+
+**🛍️ 淘宝** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Taobao-No-Ads.module)<br>
+移除淘宝 App 开屏、信息流、弹窗及广告请求
+
+**🛍️ 拼多多** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Pinduoduo-No-Ads.module)<br>
+移除拼多多 App 可直接拦截的广告请求
+
+</details>
+
+<details>
+<summary><strong>🧰 工具（2 个）</strong></summary>
+
+<br>
+
+**☁️ 百度网盘** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/BaiduNetDisk-No-Ads-Zika.module)<br>
+Zika 自维护的百度网盘去广告规则｜2026
+
+**📍 高德地图** · [**打开模块**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Amap-No-Ads-Zika-2026.module)<br>
+Zika 自维护的高德地图推广内容过滤规则｜2026
+
+</details>
+
+---
 
 ## 🧭 分流规则集
 
-<div align="center">
+引用时以 rule-providers 指向本仓库地址即可，配置模板已内置引用。每份适合什么、怎么用，见底部 [📖 说明](#-说明) 里的「规则集说明」。
 
-共 31 份自维护规则集，合计 39,171 条，模板已内置引用
+<details>
+<summary><strong>🌍 国外服务（19 个）</strong></summary>
 
-[AI](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/AI.list) · 223 条
+<br>
 
-[APNs 推送](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/APNs.list) · 3 条
+**Meta** · 557 条<br>
+[Meta.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Meta.list) · [MetaIP.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/MetaIP.list)（81 条）
 
-[去广告补充](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/AntiADSupplement.list) · 13 条
+**Google** · 1,086 条<br>
+[Google.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Google.list) · [GoogleIP.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/GoogleIP.list)（68 条）
 
-[Apple](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Apple.list) · 1,672 条
+**AI** · 223 条<br>
+[AI.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/AI.list) · [OpenAI.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/OpenAI.list)（28 条） · [Claude.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Claude.list)（21 条）
 
-[Apple 国内](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/AppleCN.list) · 302 条
+**流媒体**<br>
+[YouTube.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/YouTube.list)（178 条） · [Netflix.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Netflix.list)（23 条） · [DisneyPlus.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/DisneyPlus.list)（224 条） · [TikTok.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/TikTok.list)（40 条）
 
-[中国域名](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/ChinaDomain.list) · 128 条
+**社交与工具**<br>
+[Telegram.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Telegram.list)（21 条） · [TelegramIP.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/TelegramIP.list)（12 条） · [Github.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Github.list)（66 条）
 
-[中国 IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/ChinaIP.list) · 5,402 条
+**系统与平台**<br>
+[Apple.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Apple.list)（1,672 条） · [Microsoft.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Microsoft.list)（758 条） · [Steam.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Steam.list)（61 条）
 
-[Claude](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Claude.list) · 21 条
+**支付与加密**<br>
+[PayPal.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/PayPal.list)（245 条） · [Crypto.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Crypto.list)（247 条）
 
-[加密货币](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Crypto.list) · 247 条
+</details>
 
-[Disney+](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/DisneyPlus.list) · 224 条
+<details>
+<summary><strong>🇨🇳 国内直连（8 个）</strong></summary>
 
-[抖音](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Douyin.list) · 81 条
+<br>
 
-[Github](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Github.list) · 66 条
+**国内域名与 IP**<br>
+[ChinaDomain.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/ChinaDomain.list)（128 条，精简版） · [ChinaIP.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/ChinaIP.list)（5,402 条） · [Douyin.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Douyin.list)（81 条）
 
-[全球](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Global.list) · 27,249 条
+**国内分区**<br>
+[AppleCN.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/AppleCN.list)（302 条） · [MicrosoftCN.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/MicrosoftCN.list)（189 条） · [SteamCN.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/SteamCN.list)（19 条）
 
-[Google](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Google.list) · 1,086 条
+**局域网**<br>
+[LanDomain.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/LanDomain.list)（132 条） · [LanIP.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/LanIP.list)（28 条）
 
-[Google IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/GoogleIP.list) · 68 条
+</details>
 
-[HTTPDNS](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/HTTPDNS.list) · 14 条
+<details>
+<summary><strong>🧰 基础与兜底（4 个）</strong></summary>
 
-[局域网域名](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/LanDomain.list) · 132 条
+<br>
 
-[局域网 IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/LanIP.list) · 28 条
+[Global.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/Global.list)（27,249 条，国外兜底） · [HTTPDNS.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/HTTPDNS.list)（14 条） · [APNs.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/APNs.list)（3 条） · [AntiADSupplement.list](https://github.com/iZikaLi/-Clash-config/blob/main/Clash/Rules/AntiADSupplement.list)（13 条，去广告自维护补充）
 
-[Meta](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Meta.list) · 557 条
+</details>
 
-[Meta IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/MetaIP.list) · 81 条
-
-[Microsoft](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Microsoft.list) · 758 条
-
-[Microsoft 国内](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/MicrosoftCN.list) · 189 条
-
-[Netflix](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Netflix.list) · 23 条
-
-[OpenAI](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/OpenAI.list) · 28 条
-
-[PayPal](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/PayPal.list) · 245 条
-
-[Steam](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Steam.list) · 61 条
-
-[Steam 国内](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/SteamCN.list) · 19 条
-
-[Telegram](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Telegram.list) · 21 条
-
-[Telegram IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/TelegramIP.list) · 12 条
-
-[TikTok](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/TikTok.list) · 40 条
-
-[YouTube](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/YouTube.list) · 178 条
-
-</div>
+---
 
 ## 📌 更新记录
 
-<div align="center">
+### 2026-12-07 · 仓库上线
 
-**2026-12-07 · 仓库上线**
-首发：订阅版与手动版配置模板（防泄漏 DNS、策略组图标）、33 个去广告模块、31 份自维护分流规则集
+整套 Clash 配置仓库上线（订阅版＋手动版）
 
-</div>
+DNS 为 follow-rule 防泄漏设计，策略组带自有图标
+
+33 个去广告模块上线，由本人 Stash 覆写逐个移植
+
+自建分流规则集 31 份上线（Clash/Rules/）
+
+---
 
 ## 📖 说明
 
+**通用特性**
+
+`🇨🇳 中国大陆域名与 IP 直连` · `🌎 国际服务分流` · `🍎 Apple 服务与 APNs 推送分流` · `🌐 DNS 分流与防泄漏（follow-rule）` · `🚫 QUIC 拦截（非国内 UDP 443 默认 REJECT）` · `🎨 策略组图标`
+
 <details>
-<summary>点开看详细说明</summary>
+<summary><strong>通用特性逐条说明（点开看）</strong></summary>
 
-<div align="center">
+<br>
 
-本仓库内容为自维护：规则集由自有配置名单与官方域名整理，模块由本人 Stash 覆写逐个移植
+🇨🇳 中国大陆域名与 IP 直连：国内域名与 IP 段走直连，不绕代理节点
 
-模块脚本托管于本仓库 Clash/Scripts 目录，模块内引用均为本仓库地址
+🌎 国际服务分流：国外服务按服务各自成组，分别选择出口策略
 
-配置模板的 DNS 设计跟随规则分流，境外域名走境外解析、国内域名走国内解析，避免 DNS 泄漏
+🍎 Apple 服务与 APNs 推送分流：苹果服务与系统推送单独分流，推送不中断
 
-本仓库以 MIT 许可证发布
+🌐 DNS 分流与防泄漏（follow-rule）：DNS 解析跟随分流规则走，国内域名用国内解析、国外域名用国外解析，不经本地运营商 DNS
 
-</div>
+🚫 QUIC 拦截：非国内 UDP 443 默认 REJECT，防止 QUIC 流量绕过分流规则
+
+🎨 策略组图标：策略组使用自维护透明图标，浅色与深色模式均可辨认
 
 </details>
+
+**配置说明**
+
+订阅版：填入自己的订阅链接即可使用；按服务分流，DNS 为 follow-rule 防泄漏设计。适合已经有订阅、想导入后直接用的人。
+
+手动版：不使用订阅，导入后在 App 里添加自己的节点，策略组以 include-all 自动识别。适合自建节点、节点固定的人。
+
+两个版本共用同一套分流规则与 DNS 防泄漏设计，区别只在节点来源。
+
+**模块说明**
+
+33 个去广告模块由本人 Stash 覆写逐个移植，脚本托管于本仓库 `Clash/Scripts/`，模块内引用均为本仓库地址。带脚本的模块需开启 HTTPS 解密并装好证书。
+
+**规则集说明**
+
+Zika 自维护的分流规则集共 31 份，存放在 `Clash/Rules/`，由自有配置、上游原始数据与官方域名筛选整理，与 Stash 仓库共用同一套内容。其中：国外服务 19 份（Meta、Google 为全量版，各含域名与 IP 两份）、国内直连 8 份、基础与兜底 4 份。内容只来自三类来源：自己配置里已有的名单、上游原始数据（MetaCubeX geosite / geoip）自己筛选、各服务官方域名。
+
+用法都一样：在配置里以 rule-providers 引用，再挂到对应策略组——国外服务挂代理出口、国内挂直连、广告类挂 REJECT。每份的用途：
+
+<details>
+<summary><strong>规则集逐份说明（点开看）</strong></summary>
+
+<br>
+
+**国外服务（19 份）**
+
+**Meta.list**：Meta 全家桶（Facebook、Instagram、WhatsApp 等）域名，与 MetaIP 配套用
+
+**MetaIP.list**：Meta 的 IP 段，补上直接以 IP 访问 Meta 的情况
+
+**Google.list**：Google 全系服务域名，与 GoogleIP 配套用
+
+**GoogleIP.list**：Google 的 IP 段，配合 Google.list
+
+**AI.list**：AI 服务合集，不想细分时用这一份即可
+
+**OpenAI.list**：OpenAI / ChatGPT 专用，只想单独分流 ChatGPT 时用
+
+**Claude.list**：Claude 专用
+
+**YouTube.list**：YouTube 域名，挂流媒体出口
+
+**Netflix.list**：Netflix 域名
+
+**DisneyPlus.list**：Disney+ 域名
+
+**TikTok.list**：TikTok 国际版域名
+
+**Telegram.list**：Telegram 域名
+
+**TelegramIP.list**：Telegram 的 IP 段，配合 Telegram.list
+
+**Github.list**：GitHub 域名
+
+**Apple.list**：苹果国外服务域名（App Store、iCloud 等）
+
+**Microsoft.list**：微软国外服务域名
+
+**Steam.list**：Steam 国际版域名
+
+**PayPal.list**：PayPal 域名
+
+**Crypto.list**：加密货币相关站点域名
+
+**国内直连（8 份）**
+
+**ChinaDomain.list**：中国大陆域名合集，判断直连的主力
+
+**ChinaIP.list**：中国大陆 IP 段，配合 ChinaDomain 一起判直连
+
+**Douyin.list**：抖音相关域名，直连用
+
+**AppleCN.list**：苹果国内服务域名，直连
+
+**MicrosoftCN.list**：微软国内服务域名，直连
+
+**SteamCN.list**：Steam 国内域名，直连
+
+**LanDomain.list**：局域网与本地域名（路由器、家里设备等），直连
+
+**LanIP.list**：局域网 IP 段，直连
+
+**基础与兜底（4 份）**
+
+**Global.list**：国外兜底合集，没被前面规则命中的国外流量走这一份
+
+**HTTPDNS.list**：常见 HTTPDNS 域名，防止 App 用 HTTPDNS 绕过分流
+
+**APNs.list**：苹果推送 APNs 专用域名，保障推送分流
+
+**AntiADSupplement.list**：去广告补充域名，在模块之外再加一层域名级拦截
+
+</details>
+
+**自维护原则**
+
+自己维护，自己测试：配置与规则先在自己的设备上实测通过，再更新到仓库
+
+不隐藏未知问题：模块与规则的覆盖范围如实标注，测不准的如实说明
+
+规则尽量针对实际请求编写：按真实请求与官方域名整理，不整段套用现成规则
+
+保持配置结构清晰：分组与命名保持清楚，方便长期维护
+
+</div>
