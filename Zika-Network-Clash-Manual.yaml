@@ -1,6 +1,7 @@
 # Zika 自维护 Clash 配置模板（手动版）
 # 适用于 Clash（Project Clash）/ mihomo 内核客户端
 # 用法：导入后在 App 里添加自己的节点，策略组会自动识别（include-all）
+# 内含一个占位节点（App 不接受零节点配置），添加自己的节点后将它删除即可
 # DNS 为 follow-rule 防泄漏设计；分流规则集为本仓库自维护版本
 
 mixed-port: 7890
@@ -152,6 +153,12 @@ tun:
   dns-hijack:
     - any:53
     - tcp://any:53
+
+proxies:
+  - name: 占位节点（添加自己的节点后删除）
+    type: socks5
+    server: 127.0.0.1
+    port: 1080
 
 proxy-groups:
   - name: 默认代理
