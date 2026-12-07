@@ -1,12 +1,14 @@
 #!name=YouTube 综合去广告 · Zika
-#!desc=Zika 自维护的 YouTube 去广告覆写：脚本（托管于本仓库）按 youtubei 接口的 protobuf 消息结构解码响应，清除播放器广告投放与广告槽、信息流与搜索与 Shorts 中的广告条目，并拦截广告统计回传与 initplayback 广告请求。参数全部显式写死：blockUpload、blockImmersive、blockShorts 均为 false，不隐藏任何按钮；captionLang、lyricLang 为 zh-Hans，字幕自动译简中。不做域名级拦截。服务端缝合广告（SSAI）不在本覆写处理范围
+#!desc=Zika 自维护的 YouTube 去广告覆写：脚本（托管于本仓库）按 youtubei 接口的 protobuf 消息结构解码响应，清除播放器广告投放与广告槽、信息流与搜索与 Shorts 中的广告条目，并拦截广告统计回传、initplayback 与中段广告（ad_break）请求，log_event 请求做请求头清理。参数全部显式写死：blockUpload、blockImmersive、blockShorts 均为 false，不隐藏任何按钮；captionLang、lyricLang 为 zh-Hans，字幕自动译简中。不做域名级拦截。服务端缝合广告（SSAI）不在本覆写处理范围
 
 [Rule]
 AND,((DOMAIN-SUFFIX,googlevideo.com),(PROTOCOL,QUIC)),REJECT
 AND,((DOMAIN-SUFFIX,youtubei.googleapis.com),(PROTOCOL,QUIC)),REJECT
+AND,((DOMAIN-SUFFIX,youtubei-att.googleapis.com),(PROTOCOL,QUIC)),REJECT
 
 [URL Rewrite]
-^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback.+&oad - reject-200
+^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback.+&(?:oad|ack) - reject-200
+^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/player\/ad_break(?:\?.*)?$ - reject-200
 ^https:\/\/(?:www|m|music)\.youtube\.com\/api\/stats\/ads(?:\?.*)?$ - reject
 ^https:\/\/s\.youtube\.com\/api\/stats\/ads(?:\?.*)?$ - reject
 ^https:\/\/(?:www|m|music)\.youtube\.com\/pagead\/.*$ - reject
@@ -14,7 +16,8 @@ AND,((DOMAIN-SUFFIX,youtubei.googleapis.com),(PROTOCOL,QUIC)),REJECT
 ^https:\/\/s\.youtube\.com\/api\/stats\/qoe\?adcontext.*$ - reject
 
 [Script]
-YouTube去广告 = type=http-response, pattern=^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|get_watch)(?:\?.*)?$, requires-body=true, timeout=20, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/youtube-remove-ads-v2.js, argument={"blockUpload": false, "blockImmersive": false, "blockShorts": false, "captionLang": "zh-Hans", "lyricLang": "zh-Hans", "debug": false}
+YouTube去广告 = type=http-response, pattern=^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|get_watch|log_event|config)(?:\?.*)?$, requires-body=true, timeout=20, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/youtube-remove-ads-v3.js, argument={"blockUpload": false, "blockImmersive": false, "blockShorts": false, "captionLang": "zh-Hans", "lyricLang": "zh-Hans", "debug": false}
+YouTube请求头清理 = type=http-request, pattern=^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/log_event(?:\?.*)?$, requires-body=false, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/youtube-log-event-request.js
 
 [MITM]
-hostname = %APPEND% *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, m.youtube.com, music.youtube.com, s.youtube.com
+hostname = %APPEND% *.googlevideo.com, youtubei.googleapis.com, youtubei-att.googleapis.com, www.youtube.com, m.youtube.com, music.youtube.com, s.youtube.com
