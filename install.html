@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zika Nexus · 在 Clash 中打开</title>
+<style>
+  body { margin:0; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background:#0a0f1e; color:#e8ecf4; display:flex; min-height:100vh; align-items:center; justify-content:center; }
+  .card { text-align:center; padding:32px 24px; max-width:420px; }
+  .brand { color:#d9a441; letter-spacing:4px; font-size:13px; margin-bottom:14px; }
+  h1 { font-size:22px; margin:0 0 10px; line-height:1.4; }
+  p { color:#9aa7bd; font-size:14px; line-height:1.7; margin:6px 0; }
+  .btn { display:block; margin:22px auto 12px; background:#d9a441; color:#0a0f1e; font-size:17px; font-weight:700; padding:14px 20px; border-radius:12px; text-decoration:none; }
+  .btn2 { display:block; margin:0 auto; background:transparent; color:#9aa7bd; border:1px solid #2a3452; font-size:14px; padding:10px 16px; border-radius:10px; text-decoration:none; cursor:pointer; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="brand">✦ ZIKA NEXUS ✦</div>
+  <h1 id="title">在 Clash 中打开</h1>
+  <p id="desc">点下方按钮会跳到 Clash 的添加页面<br>在 Clash 里再点「添加」即完成</p>
+  <a class="btn" id="open" href="#">在 Clash 中打开</a>
+  <a class="btn2" id="copy" href="#">复制文件链接（手动添加）</a>
+  <p id="msg"></p>
+</div>
+<script>
+  var q = new URLSearchParams(location.search);
+  var RAW = "https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/";
+  var fileURL = null, deep = null;
+  if (q.get("m")) {
+    fileURL = RAW + "Clash/Modules/" + q.get("m");
+    deep = "clash://install-module?url=" + encodeURIComponent(fileURL);
+  } else if (q.get("c")) {
+    fileURL = RAW + q.get("c");
+    deep = "clash://install-config?url=" + encodeURIComponent(fileURL);
+  }
+  var name = q.get("n");
+  if (name) document.getElementById("title").textContent = name;
+  if (deep) {
+    document.getElementById("open").href = deep;
+    setTimeout(function(){ location.href = deep; }, 700);
+  } else {
+    document.getElementById("desc").textContent = "链接参数不完整，请从仓库 README 里点进来";
+    document.getElementById("open").style.display = "none";
+  }
+  document.getElementById("copy").addEventListener("click", function(e){
+    e.preventDefault();
+    if (!fileURL) return;
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(fileURL).then(function(){
+        document.getElementById("msg").textContent = "已复制，去 Clash 里粘贴添加";
+      });
+    }
+  });
+</script>
+</body>
+</html>
