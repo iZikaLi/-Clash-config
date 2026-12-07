@@ -1,0 +1,523 @@
+# Zika 自维护 Clash 配置模板（手动版）
+# 适用于 Clash（Project Clash）/ mihomo 内核客户端
+# 用法：导入后在 App 里添加自己的节点，策略组会自动识别（include-all）
+# DNS 为 follow-rule 防泄漏设计；分流规则集为本仓库自维护版本
+
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+profile:
+  store-selected: true
+  store-fake-ip: true
+
+hosts:
+  dns.alidns.com:
+    - 223.5.5.5
+    - 223.6.6.6
+  doh.pub:
+    - 1.12.12.21
+    - 120.53.53.53
+  dns.google:
+    - 8.8.8.8
+    - 8.8.4.4
+  cloudflare-dns.com:
+    - 1.1.1.1
+    - 1.0.0.1
+
+dns:
+  enable: true
+  ipv6: false
+  use-system-hosts: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.19.0.0/16
+  fake-ip-filter:
+    - localhost
+    - time1.cloud.tencent.com
+    - ntp.aliyun.com
+    - ntp1.aliyun.com
+    - ntp2.aliyun.com
+    - ntp3.aliyun.com
+    - ntp4.aliyun.com
+    - ntp5.aliyun.com
+    - ntp6.aliyun.com
+    - ntp7.aliyun.com
+    - ntp.tencent.com
+    - ntp1.tencent.com
+    - ntp2.tencent.com
+    - ntp3.tencent.com
+    - ntp4.tencent.com
+    - ntp5.tencent.com
+    - cn.pool.ntp.org
+    - id6.me
+    - open.e.189.cn
+    - hmrz.wo.cn
+    - nishub1.10010.com
+    - enrichgw.10010.com
+    - app.yinxiang.com
+    - cmbchina.com
+    - cmbimg.com
+    - localhost.ptlogin2.qq.com
+    - localhost.sec.qq.com
+    - music.163.com
+    - music.taihe.com
+    - songsearch.kugou.com
+    - trackercdn.kugou.com
+    - y.qq.com
+    - streamoc.music.tc.qq.com
+    - mobileoc.music.tc.qq.com
+    - isure.stream.qqmusic.qq.com
+    - dl.stream.qqmusic.qq.com
+    - aqqmusic.tc.qq.com
+    - music.migu.cn
+    - ff.dorado.sdo.com
+    - battlenet.com.cn
+    - wotgame.cn
+    - wggames.cn
+    - wowsgame.cn
+    - gcloudcs.com
+    - gcloudsdk.com
+    - mesu.apple.com
+    - swscan.apple.com
+    - swdownload.apple.com
+    - swcdn.apple.com
+    - swdist.apple.com
+    - sandai.net
+    - n0808.com
+    - ps.res.netease.com
+    - uu.163.com
+    - market.xiaomi.com
+    - oray.com
+    - orayimg.com
+    - alibaba.cdn.steampipe.steamcontent.com
+    - +.cmbchina.com
+    - +.cmbimg.com
+    - +.battlenet.com.cn
+    - +.wotgame.cn
+    - +.wggames.cn
+    - +.wowsgame.cn
+    - +.gcloudcs.com
+    - +.gcloudsdk.com
+    - +.sandai.net
+    - +.n0808.com
+    - +.uu.163.com
+    - +.market.xiaomi.com
+    - +.oray.com
+    - +.orayimg.com
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  proxy-server-nameserver:
+    - https://dns.alidns.com/dns-query
+  nameserver:
+    - https://8.8.8.8/dns-query#默认代理
+    - https://1.1.1.1/dns-query#默认代理
+  nameserver-policy:
+    geosite:apple,apple@cn:
+      - https://8.8.8.8/dns-query#默认代理
+    geosite:cn,private,microsoft@cn:
+      - https://dns.alidns.com/dns-query
+
+sniffer:
+  enable: true
+  override-destination: true
+  sniff:
+    HTTP:
+      ports:
+        - 80
+        - 8080-8880
+    TLS:
+      ports:
+        - 443
+        - 8443
+    QUIC:
+      ports:
+        - 443
+        - 8443
+  skip-domain:
+    - push.apple.com
+
+tun:
+  enable: true
+  stack: mixed
+  auto-route: true
+  strict-route: true
+  auto-detect-interface: true
+  route-exclude-address:
+    - 0.0.0.0/31
+    - ::/127
+  dns-hijack:
+    - any:53
+    - tcp://any:53
+
+proxy-groups:
+  - name: 默认代理
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/globe-glyph-v2.png
+    proxies:
+      - 自动选择
+      - 手动选择
+  - name: 手动选择
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/compass-glyph-v2.png
+    include-all: true
+  - name: 自动选择
+    type: url-test
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/speed-glyph-v2.png
+    include-all: true
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: Meta
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/meta-glyph.png?v=2
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: AI
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/chatgpt-glyph-v2.png
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: YouTube
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/youtube-glyph.png?v=2
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: Google
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/google-glyph.png?v=2
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: Github
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/github-glyph-v3.png
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: Telegram
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/telegram-glyph.png?v=2
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: TikTok
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/tiktok-glyph-v2.png
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: Netflix
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/netflix-glyph.png?v=2
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: Wallet
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/wallet-glyph-v2.png
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: Steam
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/steam-glyph-v2.png
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+  - name: Apple
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/apple-glyph.png?v=2
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - DIRECT
+  - name: Microsoft
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/microsoft-glyph.png?v=2
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+      - DIRECT
+  - name: 漏网之鱼
+    type: select
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/final-glyph-v2.png
+    proxies:
+      - 默认代理
+      - 手动选择
+      - 自动选择
+
+rule-providers:
+  Meta:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Meta.list
+    path: ./ruleset/Meta.list
+    interval: 86400
+  MetaIP:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/MetaIP.list
+    path: ./ruleset/MetaIP.list
+    interval: 86400
+  AI:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/AI.list
+    path: ./ruleset/AI.list
+    interval: 86400
+  OpenAI:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/OpenAI.list
+    path: ./ruleset/OpenAI.list
+    interval: 86400
+  Claude:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Claude.list
+    path: ./ruleset/Claude.list
+    interval: 86400
+  YouTube:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/YouTube.list
+    path: ./ruleset/YouTube.list
+    interval: 86400
+  Google:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Google.list
+    path: ./ruleset/Google.list
+    interval: 86400
+  GoogleIP:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/GoogleIP.list
+    path: ./ruleset/GoogleIP.list
+    interval: 86400
+  Github:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Github.list
+    path: ./ruleset/Github.list
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Telegram.list
+    path: ./ruleset/Telegram.list
+    interval: 86400
+  TelegramIP:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/TelegramIP.list
+    path: ./ruleset/TelegramIP.list
+    interval: 86400
+  TikTok:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/TikTok.list
+    path: ./ruleset/TikTok.list
+    interval: 86400
+  Netflix:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Netflix.list
+    path: ./ruleset/Netflix.list
+    interval: 86400
+  DisneyPlus:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/DisneyPlus.list
+    path: ./ruleset/DisneyPlus.list
+    interval: 86400
+  PayPal:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/PayPal.list
+    path: ./ruleset/PayPal.list
+    interval: 86400
+  Crypto:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Crypto.list
+    path: ./ruleset/Crypto.list
+    interval: 86400
+  Steam:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Steam.list
+    path: ./ruleset/Steam.list
+    interval: 86400
+  SteamCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/SteamCN.list
+    path: ./ruleset/SteamCN.list
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Apple.list
+    path: ./ruleset/Apple.list
+    interval: 86400
+  AppleCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/AppleCN.list
+    path: ./ruleset/AppleCN.list
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Microsoft.list
+    path: ./ruleset/Microsoft.list
+    interval: 86400
+  MicrosoftCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/MicrosoftCN.list
+    path: ./ruleset/MicrosoftCN.list
+    interval: 86400
+  ChinaDomain:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/ChinaDomain.list
+    path: ./ruleset/ChinaDomain.list
+    interval: 86400
+  ChinaIP:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/ChinaIP.list
+    path: ./ruleset/ChinaIP.list
+    interval: 86400
+  Douyin:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Douyin.list
+    path: ./ruleset/Douyin.list
+    interval: 86400
+  LanDomain:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/LanDomain.list
+    path: ./ruleset/LanDomain.list
+    interval: 86400
+  LanIP:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/LanIP.list
+    path: ./ruleset/LanIP.list
+    interval: 86400
+  Global:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Global.list
+    path: ./ruleset/Global.list
+    interval: 86400
+  HTTPDNS:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/HTTPDNS.list
+    path: ./ruleset/HTTPDNS.list
+    interval: 86400
+  APNs:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/APNs.list
+    path: ./ruleset/APNs.list
+    interval: 86400
+  AntiADSupplement:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/AntiADSupplement.list
+    path: ./ruleset/AntiADSupplement.list
+    interval: 86400
+
+rules:
+  - DST-PORT,53,REJECT
+  - DST-PORT,853,REJECT
+  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
+  - DST-PORT,3478,REJECT
+  - RULE-SET,LanDomain,DIRECT
+  - RULE-SET,LanIP,DIRECT,no-resolve
+  - RULE-SET,HTTPDNS,REJECT
+  - RULE-SET,AntiADSupplement,REJECT
+  - RULE-SET,APNs,Apple
+  - RULE-SET,Meta,Meta
+  - RULE-SET,MetaIP,Meta,no-resolve
+  - RULE-SET,AI,AI
+  - RULE-SET,OpenAI,AI
+  - RULE-SET,Claude,AI
+  - RULE-SET,YouTube,YouTube
+  - RULE-SET,Google,Google
+  - RULE-SET,GoogleIP,Google,no-resolve
+  - RULE-SET,Github,Github
+  - RULE-SET,Telegram,Telegram
+  - RULE-SET,TelegramIP,Telegram,no-resolve
+  - RULE-SET,TikTok,TikTok
+  - RULE-SET,Netflix,Netflix
+  - RULE-SET,DisneyPlus,Netflix
+  - RULE-SET,PayPal,Wallet
+  - RULE-SET,Crypto,Wallet
+  - RULE-SET,Steam,Steam
+  - RULE-SET,SteamCN,DIRECT
+  - RULE-SET,Apple,Apple
+  - RULE-SET,AppleCN,Apple
+  - RULE-SET,Microsoft,Microsoft
+  - RULE-SET,MicrosoftCN,Microsoft
+  - RULE-SET,Douyin,DIRECT
+  - RULE-SET,ChinaDomain,DIRECT
+  - RULE-SET,ChinaIP,DIRECT,no-resolve
+  - RULE-SET,Global,默认代理
+  - MATCH,漏网之鱼
