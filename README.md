@@ -28,73 +28,73 @@ Zika 自维护的 Clash 配置仓库：配置模板 · 去广告模块 · 分流
 
 <div align="center">
 
-共 33 个去广告模块。点模块名在 Clash 里预填添加页，再点「添加」即可；带脚本的模块需开启 HTTPS 解密并装好证书
+共 33 个去广告模块。点模块名打开模块文件，复制该文件的链接，到 Clash「添加模块」里粘贴即可；带脚本的模块需开启 HTTPS 解密并装好证书
 
-[高德地图综合去广告 · Zika 2026](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FAmap-No-Ads-Zika-2026.module)
+[高德地图综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Amap-No-Ads-Zika-2026.module)
 
-[百度网盘综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FBaiduNetDisk-No-Ads-Zika.module)
+[百度网盘综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/BaiduNetDisk-No-Ads-Zika.module)
 
-[哔哩哔哩](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FBilibili-No-Ads-Zika-2026.module)
+[哔哩哔哩](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Bilibili-No-Ads-Zika-2026.module)
 
-[酷安综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FCoolapk-No-Ads-Zika-2026.module)
+[酷安综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Coolapk-No-Ads-Zika-2026.module)
 
-[豆瓣综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FDouban-No-Ads-Zika.module)
+[豆瓣综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douban-No-Ads-Zika.module)
 
-[抖音综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FDouyin-No-Ads-Zika.module)
+[抖音综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douyin-No-Ads-Zika.module)
 
-[斗鱼综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FDouyu-No-Ads-Zika-2026.module)
+[斗鱼综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douyu-No-Ads-Zika-2026.module)
 
-[虎牙直播综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FHuya-No-Ads-Zika-2026.module)
+[虎牙直播综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Huya-No-Ads-Zika-2026.module)
 
-[爱奇艺综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FIQiyi-No-Ads.module)
+[爱奇艺综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/IQiyi-No-Ads.module)
 
-[京东综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FJD-No-Opening-Ads.module)
+[京东综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/JD-No-Opening-Ads.module)
 
-[快手综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FKuaishou-No-Ads-Zika.module)
+[快手综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Kuaishou-No-Ads-Zika.module)
 
-[美团综合去广告](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FMeituan-No-Opening-Ads.module)
+[美团综合去广告](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Meituan-No-Opening-Ads.module)
 
-[NGA 综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FNGA-No-Ads-Zika-2026.module)
+[NGA 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NGA-No-Ads-Zika-2026.module)
 
-[网易云音乐综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FNeteaseCloudMusic-No-Ads-Zika.module)
+[网易云音乐综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NeteaseCloudMusic-No-Ads-Zika.module)
 
-[网易新闻综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FNeteaseNews-No-Ads-Zika.module)
+[网易新闻综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NeteaseNews-No-Ads-Zika.module)
 
-[拼多多综合去广告](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FPinduoduo-No-Ads.module)
+[拼多多综合去广告](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Pinduoduo-No-Ads.module)
 
-[汽水音乐](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FQishui-No-Ads-Zika-2026.module)
+[汽水音乐](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Qishui-No-Ads-Zika-2026.module)
 
-[红果短剧综合去广告 · Zika 2026](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FRedFruit-No-Ads-Zika-2026.module)
+[红果短剧综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/RedFruit-No-Ads-Zika-2026.module)
 
-[Reddit 综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FReddit-No-Ads-Zika-2026.module)
+[Reddit 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Reddit-No-Ads-Zika-2026.module)
 
-[Soul 综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FSoul-No-Ads-Zika-2026.module)
+[Soul 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Soul-No-Ads-Zika-2026.module)
 
-[Spotify 部分解锁 Premium + 去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FSpotify-No-Ads-Zika-2026.module)
+[Spotify 部分解锁 Premium + 去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Spotify-No-Ads-Zika-2026.module)
 
-[淘宝综合去广告](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FTaobao-No-Ads.module)
+[淘宝综合去广告](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Taobao-No-Ads.module)
 
-[腾讯视频综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FTencentVideo-No-Ads-Zika.module)
+[腾讯视频综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/TencentVideo-No-Ads-Zika.module)
 
-[百度贴吧综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FTieba-No-Ads-Zika.module)
+[百度贴吧综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Tieba-No-Ads-Zika.module)
 
-[今日头条综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FToutiao-No-Ads-Zika.module)
+[今日头条综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Toutiao-No-Ads-Zika.module)
 
-[Twitch 综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FTwitch-No-Ads-Zika-2026.module)
+[Twitch 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Twitch-No-Ads-Zika-2026.module)
 
-[微信小程序 · 朋友圈去广告 · Zika 2026](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FWeChat-Zika-2026.module)
+[微信小程序 · 朋友圈去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/WeChat-Zika-2026.module)
 
-[微博综合去广告 · Zika 2026](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FWeibo-No-Ads-Zika-2026.module)
+[微博综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Weibo-No-Ads-Zika-2026.module)
 
-[X（Twitter）综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FX-No-Ads-Zika-2026.module)
+[X（Twitter）综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/X-No-Ads-Zika-2026.module)
 
-[小红书综合去广告 · Zika 2026](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FXiaoHongShu-No-Ads-Zika-2026.module)
+[小红书综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/XiaoHongShu-No-Ads-Zika-2026.module)
 
-[YouTube 综合去广告 · Zika](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FYouTube-No-Ads-Zika-2026.module)
+[YouTube 综合去广告 · Zika](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/YouTube-No-Ads-Zika-2026.module)
 
-[优酷综合去广告](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FYouku-No-Ads.module)
+[优酷综合去广告](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Youku-No-Ads.module)
 
-[知乎综合去广告 · Zika 2026](clash://install-module?url=https%3A%2F%2Fraw.githubusercontent.com%2FiZikaLi%2F-Clash-config%2Fmain%2FClash%2FModules%2FZhihu-No-Ads-Zika-2026.module)
+[知乎综合去广告 · Zika 2026](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Zhihu-No-Ads-Zika-2026.module)
 
 </div>
 
