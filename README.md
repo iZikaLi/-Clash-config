@@ -104,67 +104,67 @@ Zika 自维护的 Clash 配置仓库：配置模板 · 去广告模块 · 分流
 
 共 31 份自维护规则集，合计 39,171 条，模板已内置引用
 
-AI · 223 条
+[AI](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/AI.list) · 223 条
 
-APNs 推送 · 3 条
+[APNs 推送](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/APNs.list) · 3 条
 
-去广告补充 · 13 条
+[去广告补充](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/AntiADSupplement.list) · 13 条
 
-Apple · 1,672 条
+[Apple](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Apple.list) · 1,672 条
 
-Apple 国内 · 302 条
+[Apple 国内](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/AppleCN.list) · 302 条
 
-中国域名 · 128 条
+[中国域名](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/ChinaDomain.list) · 128 条
 
-中国 IP · 5,402 条
+[中国 IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/ChinaIP.list) · 5,402 条
 
-Claude · 21 条
+[Claude](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Claude.list) · 21 条
 
-加密货币 · 247 条
+[加密货币](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Crypto.list) · 247 条
 
-Disney+ · 224 条
+[Disney+](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/DisneyPlus.list) · 224 条
 
-抖音 · 81 条
+[抖音](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Douyin.list) · 81 条
 
-Github · 66 条
+[Github](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Github.list) · 66 条
 
-全球 · 27,249 条
+[全球](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Global.list) · 27,249 条
 
-Google · 1,086 条
+[Google](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Google.list) · 1,086 条
 
-Google IP · 68 条
+[Google IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/GoogleIP.list) · 68 条
 
-HTTPDNS · 14 条
+[HTTPDNS](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/HTTPDNS.list) · 14 条
 
-局域网域名 · 132 条
+[局域网域名](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/LanDomain.list) · 132 条
 
-局域网 IP · 28 条
+[局域网 IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/LanIP.list) · 28 条
 
-Meta · 557 条
+[Meta](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Meta.list) · 557 条
 
-Meta IP · 81 条
+[Meta IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/MetaIP.list) · 81 条
 
-Microsoft · 758 条
+[Microsoft](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Microsoft.list) · 758 条
 
-Microsoft 国内 · 189 条
+[Microsoft 国内](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/MicrosoftCN.list) · 189 条
 
-Netflix · 23 条
+[Netflix](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Netflix.list) · 23 条
 
-OpenAI · 28 条
+[OpenAI](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/OpenAI.list) · 28 条
 
-PayPal · 245 条
+[PayPal](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/PayPal.list) · 245 条
 
-Steam · 61 条
+[Steam](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Steam.list) · 61 条
 
-Steam 国内 · 19 条
+[Steam 国内](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/SteamCN.list) · 19 条
 
-Telegram · 21 条
+[Telegram](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/Telegram.list) · 21 条
 
-Telegram IP · 12 条
+[Telegram IP](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/TelegramIP.list) · 12 条
 
-TikTok · 40 条
+[TikTok](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/TikTok.list) · 40 条
 
-YouTube · 178 条
+[YouTube](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Rules/YouTube.list) · 178 条
 
 </div>
 
