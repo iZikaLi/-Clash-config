@@ -265,7 +265,7 @@ Leak-proof follow-rule DNS design; policy groups carry custom icons
 
 Subscription: paste in your own subscription link and go; per-service routing with leak-proof follow-rule DNS. For people who already have a subscription and want to import and use it right away.
 
-Manual: no subscription; import it, add your own nodes in the app, and policy groups pick them up automatically with include-all. For people with self-hosted or fixed nodes.
+Manual: no subscription; it ships with one example node as a placeholder — replace it with your own node before importing (the app rejects configs with no nodes at all), then keep adding nodes in the app; policy groups pick them up automatically with include-all. For people with self-hosted or fixed nodes.
 
 Both versions share the same routing rules and leak-proof DNS design; they differ only in where the nodes come from.
 
