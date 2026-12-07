@@ -23,44 +23,44 @@ Zika 自维护的 Clash 配置模板、分流规则集与去广告模块集合�
 
 ## 🚫 去广告
 
-Zika 自维护的去广告模块，按分类折叠，点击分类展开，点「一键导入」会跳到 Clash 的添加模块页，点「添加」即完成；点模块名也能打开文件手动复制链接：
+Zika 自维护的去广告模块，按分类折叠，点击分类展开，点「一键导入」会跳到 Clash 的添加模块页，点「添加」即完成：
 
 <details>
 <summary><strong>🎬 视频娱乐（11 个）</strong></summary>
 
 <br>
 
-**哔哩哔哩** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Bilibili-No-Ads-Zika-2026.module)<br>
+**哔哩哔哩** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Bilibili-No-Ads-Zika-2026.module&n=%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9)<br>
 Zika Bilibili 去广告：开屏广告、首页推荐广告、首页 Banner、直播间 Banner、商品悬浮窗等
 
-**🥝 爱奇艺** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/IQiyi-No-Ads.module)<br>
+**🥝 爱奇艺** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=IQiyi-No-Ads.module&n=%F0%9F%A5%9D%20%E7%88%B1%E5%A5%87%E8%89%BA)<br>
 移除爱奇艺 App 可直接拦截的开屏相关、信息流、贴片、Banner、弹窗及广告请求
 
-**▶️ 优酷** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Youku-No-Ads.module)<br>
+**▶️ 优酷** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Youku-No-Ads.module&n=%E2%96%B6%EF%B8%8F%20%E4%BC%98%E9%85%B7)<br>
 移除优酷 App 开屏、信息流、贴片、Banner、弹窗及广告资源
 
-**🎬 腾讯视频** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/TencentVideo-No-Ads-Zika.module)<br>
+**🎬 腾讯视频** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=TencentVideo-No-Ads-Zika.module&n=%F0%9F%8E%AC%20%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91)<br>
 Zika 自维护的腾讯视频去广告规则
 
-**🍅 红果短剧** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/RedFruit-No-Ads-Zika-2026.module)<br>
+**🍅 红果短剧** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=RedFruit-No-Ads-Zika-2026.module&n=%F0%9F%8D%85%20%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7)<br>
 Zika 自维护的红果短剧广告过滤规则｜开屏、插播、全屏、信息流及广告回传｜2026
 
-**🎵 抖音** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douyin-No-Ads-Zika.module)<br>
+**🎵 抖音** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Douyin-No-Ads-Zika.module&n=%F0%9F%8E%B5%20%E6%8A%96%E9%9F%B3)<br>
 Zika 自维护的抖音去广告规则
 
-**⚡ 快手** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Kuaishou-No-Ads-Zika.module)<br>
+**⚡ 快手** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Kuaishou-No-Ads-Zika.module&n=%E2%9A%A1%20%E5%BF%AB%E6%89%8B)<br>
 Zika 自维护的快手去广告规则，只拦截明确的广告请求与素材，不影响正常视频与直播
 
-**🐯 虎牙直播** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Huya-No-Ads-Zika-2026.module)<br>
+**🐯 虎牙直播** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Huya-No-Ads-Zika-2026.module&n=%F0%9F%90%AF%20%E8%99%8E%E7%89%99%E7%9B%B4%E6%92%AD)<br>
 Zika 自维护的虎牙直播去广告规则，拦截已确认的广告域、广告素材接口与广告监测上报，不处理拉流与业务接口
 
-**🐟 斗鱼** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douyu-No-Ads-Zika-2026.module)<br>
+**🐟 斗鱼** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Douyu-No-Ads-Zika-2026.module&n=%F0%9F%90%9F%20%E6%96%97%E9%B1%BC)<br>
 Zika 自维护的斗鱼去广告规则，针对优量汇 SDK 投放通道，不处理斗鱼业务接口
 
-**▶️ YouTube** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/YouTube-No-Ads-Zika-2026.module)<br>
+**▶️ YouTube** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=YouTube-No-Ads-Zika-2026.module&n=%E2%96%B6%EF%B8%8F%20YouTube)<br>
 Zika 自维护的 YouTube 去广告模块：清除播放器、信息流、搜索与 Shorts 中的广告，拦截广告统计回传与 initplayback 广告请求；不隐藏任何按钮，字幕自动译简中，不做域名级拦截
 
-**🎮 Twitch** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Twitch-No-Ads-Zika-2026.module)<br>
+**🎮 Twitch** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Twitch-No-Ads-Zika-2026.module&n=%F0%9F%8E%AE%20Twitch)<br>
 Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广告边缘域；直播流内缝合广告网络层不可拦截
 
 </details>
@@ -70,13 +70,13 @@ Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广�
 
 <br>
 
-**🎵 网易云音乐** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NeteaseCloudMusic-No-Ads-Zika.module)<br>
+**🎵 网易云音乐** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=NeteaseCloudMusic-No-Ads-Zika.module&n=%F0%9F%8E%B5%20%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90)<br>
 Zika 自维护的网易云音乐广告拦截规则
 
-**🥤 汽水音乐** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Qishui-No-Ads-Zika-2026.module)<br>
+**🥤 汽水音乐** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Qishui-No-Ads-Zika-2026.module&n=%F0%9F%A5%A4%20%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90)<br>
 Zika 汽水音乐去广告：视频广告、通用广告、广告弹窗、我的页面推广、热门搜索等
 
-**🎧 Spotify** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Spotify-No-Ads-Zika-2026.module)<br>
+**🎧 Spotify** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Spotify-No-Ads-Zika-2026.module&n=%F0%9F%8E%A7%20Spotify)<br>
 Zika 自维护。部分解锁 Premium + 去广告：改写账户属性、过滤信息流广告段、拦截广告投放与追踪接口；音质「超高」不支持
 
 </details>
@@ -86,43 +86,43 @@ Zika 自维护。部分解锁 Premium + 去广告：改写账户属性、过滤�
 
 <br>
 
-**📕 小红书** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/XiaoHongShu-No-Ads-Zika-2026.module)<br>
+**📕 小红书** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=XiaoHongShu-No-Ads-Zika-2026.module&n=%F0%9F%93%95%20%E5%B0%8F%E7%BA%A2%E4%B9%A6)<br>
 Zika 自维护的小红书去广告规则｜开屏优先
 
-**🟥 微博** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Weibo-No-Ads-Zika-2026.module)<br>
+**🟥 微博** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Weibo-No-Ads-Zika-2026.module&n=%F0%9F%9F%A5%20%E5%BE%AE%E5%8D%9A)<br>
 Zika 自维护的微博 2026 去广告规则｜开屏优先
 
-**🟦 知乎** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Zhihu-No-Ads-Zika-2026.module)<br>
+**🟦 知乎** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Zhihu-No-Ads-Zika-2026.module&n=%F0%9F%9F%A6%20%E7%9F%A5%E4%B9%8E)<br>
 Zika 自维护的知乎去广告规则｜开屏优先
 
-**📰 今日头条** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Toutiao-No-Ads-Zika.module)<br>
+**📰 今日头条** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Toutiao-No-Ads-Zika.module&n=%F0%9F%93%B0%20%E4%BB%8A%E6%97%A5%E5%A4%B4%E6%9D%A1)<br>
 Zika 自维护的今日头条广告拦截规则
 
-**📰 网易新闻** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NeteaseNews-No-Ads-Zika.module)<br>
+**📰 网易新闻** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=NeteaseNews-No-Ads-Zika.module&n=%F0%9F%93%B0%20%E7%BD%91%E6%98%93%E6%96%B0%E9%97%BB)<br>
 Zika 自维护的网易新闻去广告规则，只拦截已识别的广告投放请求，不影响新闻与视频内容
 
-**🏮 百度贴吧** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Tieba-No-Ads-Zika.module)<br>
+**🏮 百度贴吧** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Tieba-No-Ads-Zika.module&n=%F0%9F%8F%AE%20%E7%99%BE%E5%BA%A6%E8%B4%B4%E5%90%A7)<br>
 Zika 自维护的百度贴吧 2026 去广告规则，优先处理开屏、Feed 广告及明确广告请求
 
-**🎬 豆瓣** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Douban-No-Ads-Zika.module)<br>
+**🎬 豆瓣** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Douban-No-Ads-Zika.module&n=%F0%9F%8E%AC%20%E8%B1%86%E7%93%A3)<br>
 Zika 自维护的豆瓣去广告规则，只拦截已确认的广告请求，不影响内容、评论、电影与小组功能
 
-**💬 微信** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/WeChat-Zika-2026.module)<br>
+**💬 微信** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=WeChat-Zika-2026.module&n=%F0%9F%92%AC%20%E5%BE%AE%E4%BF%A1)<br>
 Zika 自维护｜微信朋友圈与小程序广告过滤｜2026
 
-**🆒 酷安** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Coolapk-No-Ads-Zika-2026.module)<br>
+**🆒 酷安** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Coolapk-No-Ads-Zika-2026.module&n=%F0%9F%86%92%20%E9%85%B7%E5%AE%89)<br>
 Zika 自维护的酷安去广告规则，只处理联盟 SDK 的广告接口，酷安自有 API 不做处理以免影响功能
 
-**🗡️ NGA** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/NGA-No-Ads-Zika-2026.module)<br>
+**🗡️ NGA** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=NGA-No-Ads-Zika-2026.module&n=%F0%9F%97%A1%EF%B8%8F%20NGA)<br>
 Zika 自维护的 NGA 去广告规则，只处理已有实证的联盟广告接口，论坛内容域不做处理
 
-**💜 Soul** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Soul-No-Ads-Zika-2026.module)<br>
+**💜 Soul** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Soul-No-Ads-Zika-2026.module&n=%F0%9F%92%9C%20Soul)<br>
 Zika 自维护的 Soul 去广告规则，只拦截已确认的自有广告域名与接口，不影响广场、聊天等功能
 
-**𝕏 X** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/X-No-Ads-Zika-2026.module)<br>
+**𝕏 X** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=X-No-Ads-Zika-2026.module&n=%F0%9D%95%8F%20X)<br>
 Zika 自维护的 X 去广告规则，仅适用于浏览器 / PWA 打开的 x.com；原生 App 存在证书锁定，对其无效
 
-**👽 Reddit** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Reddit-No-Ads-Zika-2026.module)<br>
+**👽 Reddit** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Reddit-No-Ads-Zika-2026.module&n=%F0%9F%91%BD%20Reddit)<br>
 Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推广帖，并拦截第一方追踪上报
 
 </details>
@@ -132,16 +132,16 @@ Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推�
 
 <br>
 
-**🍔 美团** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Meituan-No-Opening-Ads.module)<br>
+**🍔 美团** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Meituan-No-Opening-Ads.module&n=%F0%9F%8D%94%20%E7%BE%8E%E5%9B%A2)<br>
 移除美团 App 开屏、信息流、Banner、弹窗及广告资源
 
-**🛒 京东** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/JD-No-Opening-Ads.module)<br>
+**🛒 京东** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=JD-No-Opening-Ads.module&n=%F0%9F%9B%92%20%E4%BA%AC%E4%B8%9C)<br>
 移除京东 App 已确认的广告、开屏及营销请求，尽量避免影响正常功能
 
-**🛍️ 淘宝** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Taobao-No-Ads.module)<br>
+**🛍️ 淘宝** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Taobao-No-Ads.module&n=%F0%9F%9B%8D%EF%B8%8F%20%E6%B7%98%E5%AE%9D)<br>
 移除淘宝 App 开屏、信息流、弹窗及广告请求
 
-**🛍️ 拼多多** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Pinduoduo-No-Ads.module)<br>
+**🛍️ 拼多多** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Pinduoduo-No-Ads.module&n=%F0%9F%9B%8D%EF%B8%8F%20%E6%8B%BC%E5%A4%9A%E5%A4%9A)<br>
 移除拼多多 App 可直接拦截的广告请求
 
 </details>
@@ -151,10 +151,10 @@ Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推�
 
 <br>
 
-**☁️ 百度网盘** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/BaiduNetDisk-No-Ads-Zika.module)<br>
+**☁️ 百度网盘** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=BaiduNetDisk-No-Ads-Zika.module&n=%E2%98%81%EF%B8%8F%20%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98)<br>
 Zika 自维护的百度网盘去广告规则｜2026
 
-**📍 高德地图** · [**复制**](https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Modules/Amap-No-Ads-Zika-2026.module)<br>
+**📍 高德地图** · [**一键导入**](https://izikali.github.io/-Clash-config/install.html?m=Amap-No-Ads-Zika-2026.module&n=%F0%9F%93%8D%20%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE)<br>
 Zika 自维护的高德地图推广内容过滤规则｜2026
 
 </details>
