@@ -1,0 +1,16 @@
+#!name=Soul 综合去广告 · Zika
+#!desc=Zika 自维护的 Soul 去广告规则，拦截已确认的 Soul 自有广告域名与广告接口，避免影响广场、聊天等正常功能
+
+[URL Rewrite]
+^https?:\/\/ssp\.soulapp\.cn\/.*$ - reject
+^https?:\/\/ad\.soulapp\.cn\/.*$ - reject
+^https?:\/\/soul-ad\.soulapp\.cn\/.*$ - reject
+^https?:\/\/ad-reward\.soulapp\.cn\/.*$ - reject
+^https?:\/\/soul-commercial\.soulapp\.cn\/api\/ad\/.*$ - reject
+^https?:\/\/increase-openapi\.soulapp\.cn\/increase\/startup\/policy(?:\?.*)?$ - reject
+^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/get_ads(?:\?.*)?$ - reject
+^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/server_bidding\/pre_fetch\/.*$ - reject
+^https?:\/\/mi\.gdt\.qq\.com\/api\/v3(?:\?.*)?$ - reject
+
+[MITM]
+hostname = %APPEND% ssp.soulapp.cn, ad.soulapp.cn, soul-ad.soulapp.cn, ad-reward.soulapp.cn, soul-commercial.soulapp.cn, increase-openapi.soulapp.cn, api-access.pangolin-sdk-toutiao.com, mi.gdt.qq.com

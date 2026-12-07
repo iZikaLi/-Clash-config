@@ -1,0 +1,13 @@
+#!name=腾讯视频综合去广告 · Zika
+#!desc=Zika 自维护的腾讯视频去广告规则
+
+[URL Rewrite]
+^https?:\/\/appcfg\.v\.qq\.com\/.*(?:ad|advert|ads)(?:[\/?&].*)?$ - reject
+^https?:\/\/rdeliver\.qq\.com\/.*(?:ad|advert|ads)(?:[\/?&].*)?$ - reject
+^https?:\/\/(?:pgdt\.gtimg\.cn|adsmind\.gdtimg\.com)\/.*$ - reject
+^https?:\/\/(?:c|v|rpt)\.gdt\.qq\.com\/.*(?:gdt_|creative_|view|click|stats)(?:[\/?&].*)?$ - reject
+^https?:\/\/wa\.gtimg\.com\/adxcdn\/.*\.(?:jpg|jpeg|png|webp)(?:\?.*)?$ - reject
+^https?:\/\/(?:video\.dispatch\.tc\.qq\.com|vmind\.qqvideo\.tc\.qq\.com)\/.*\.mp4(?:\?.*)?$ - reject
+
+[MITM]
+hostname = %APPEND% appcfg.v.qq.com, rdeliver.qq.com, pgdt.gtimg.cn, adsmind.gdtimg.com, c.gdt.qq.com, v.gdt.qq.com, rpt.gdt.qq.com, wa.gtimg.com, video.dispatch.tc.qq.com, vmind.qqvideo.tc.qq.com

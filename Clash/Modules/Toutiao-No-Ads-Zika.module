@@ -1,0 +1,10 @@
+#!name=今日头条综合去广告 · Zika
+#!desc=Zika 自维护的今日头条广告拦截规则
+
+[URL Rewrite]
+^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/get_ads(?:\?.*)?$ - reject
+^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/server_bidding\/pre_fetch\/.*$ - reject
+^https?:\/\/sf3-fe-tos\.pglstatp-toutiao\.com\/obj\/ad-pattern\/renderer\/.*$ - reject
+
+[MITM]
+hostname = %APPEND% api-access.pangolin-sdk-toutiao.com, sf3-fe-tos.pglstatp-toutiao.com

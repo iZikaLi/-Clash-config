@@ -1,0 +1,10 @@
+#!name=拼多多综合去广告
+#!desc=移除拼多多 App 可直接拦截的广告请求
+
+[URL Rewrite]
+^https?:\/\/api\.pinduoduo\.com\/.*\/ad.*$ - reject
+^https?:\/\/images\.pinduoduo\.com\/.*\/ad[s]?\/.*$ - reject
+^https?:\/\/social\.pinduoduo\.com\/.*$ - reject
+
+[MITM]
+hostname = %APPEND% api.pinduoduo.com, images.pinduoduo.com, social.pinduoduo.com

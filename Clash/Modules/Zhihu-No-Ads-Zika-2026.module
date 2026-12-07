@@ -1,0 +1,13 @@
+#!name=知乎综合去广告 · Zika 2026
+#!desc=Zika 自维护的知乎去广告规则｜开屏优先
+
+[URL Rewrite]
+^https:\/\/api\.zhihu\.com\/(?:commercial|ad|ads)\/.*(?:splash|startup|launch).*$ - reject-dict
+^https:\/\/api\.zhihu\.com\/.*\/splash(?:\/.*)?(?:\?.*)?$ - reject-dict
+^https:\/\/api\.zhihu\.com\/(?:commercial|ad|ads)\/.*$ - reject-dict
+^https:\/\/api\.zhihu\.com\/(?:feed|topstory)\/.*(?:ad|ads|advert).*$ - reject-dict
+^https:\/\/api\.zhihu\.com\/.*(?:ad|ads)\/(?:click|view|track|report).*$ - reject
+^https:\/\/(?:api|www)\.zhihu\.com\/.*(?:\/ad\/|\/ads\/|\/advertisement\/).*$ - reject
+
+[MITM]
+hostname = %APPEND% api.zhihu.com, www.zhihu.com

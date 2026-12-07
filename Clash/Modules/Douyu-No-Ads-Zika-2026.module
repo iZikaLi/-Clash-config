@@ -1,0 +1,10 @@
+#!name=斗鱼综合去广告 · Zika
+#!desc=Zika 自维护的斗鱼去广告规则。斗鱼广告主要由优量汇 SDK 通道投放（斗鱼官方第三方共享清单），本覆写针对优量汇投放接口与素材，不处理斗鱼业务接口
+
+[URL Rewrite]
+^https?:\/\/mi\.gdt\.qq\.com\/api\/v3(?:\?.*)?$ - reject
+^https?:\/\/sdk\.e\.qq\.com\/.*$ - reject
+^https?:\/\/pgdt\.gtimg\.com\/.*$ - reject
+
+[MITM]
+hostname = %APPEND% mi.gdt.qq.com, sdk.e.qq.com, pgdt.gtimg.com

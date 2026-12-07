@@ -1,0 +1,28 @@
+#!name=Spotify 部分解锁 Premium + 去广告 · Zika
+#!desc=Zika 自维护。部分解锁 Premium + 去广告：对 bootstrap/customize 与 remote-config/nebula 配置接口的返回做 Premium 配置改写，过滤首页/搜索/滚动流的广告段，拦截广告投放、广告追踪与 Premium 校验接口。建议启用后重新登录 Spotify 再使用；音质「超高」由服务端控制，本覆写不支持
+
+[Rule]
+AND,((DOMAIN-SUFFIX,spotify.com),(PROTOCOL,QUIC)),REJECT
+DOMAIN,aet.spotify.com,REJECT
+
+[URL Rewrite]
+^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/pendragon\/.*$ - reject-dict
+^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:ads\/|ad-logic\/|[^?#]*\/ad-on-app-open|premium-marketing\/upsellOffer).*$ - reject
+^https?:\/\/ads-fa\.spotify\.com\/.*$ - reject
+^https?:\/\/adeventtracker\.spotify\.com\/.*$ - reject
+
+[Header Rewrite]
+http-request ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/user-customization-service\/v1\/customize header-del if-none-match
+http-request ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$ header-del if-none-match
+
+[Script]
+spotify-proto = type=http-response, pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(\?.*)?$, requires-body=true, timeout=10, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/spotify-proto-v3.js
+spotify-proto-2 = type=http-response, pattern=^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$, requires-body=true, timeout=10, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/spotify-proto-v3.js
+spotify-feed = type=http-response, pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/browsita\/v.\/browse, requires-body=true, timeout=10, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/spotify-feed-v3.js
+spotify-feed-2 = type=http-response, pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/casita\/v.\/home\/, requires-body=true, timeout=10, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/spotify-feed-v3.js
+spotify-feed-3 = type=http-response, pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/scrollsita\/v.\/scroll\/spotify, requires-body=true, timeout=10, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/spotify-feed-v3.js
+spotify-gabo = type=http-request, pattern=^https:\/\/(.*-spclient\.spotify\.com(:443)?|spclient\.wg\.spotify\.com)\/gabo-receiver-service, requires-body=false, timeout=10, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/spotify-gabo-v3.js
+spotify-json = type=http-request, pattern=^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:artistview\/v1\/artist|album-entity-view\/v2\/album)\/.*$, requires-body=false, timeout=10, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/spotify-json-v3.js
+
+[MITM]
+hostname = %APPEND% spclient.wg.spotify.com, *spclient.spotify.com, ads-fa.spotify.com, adeventtracker.spotify.com

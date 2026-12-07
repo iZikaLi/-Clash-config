@@ -1,0 +1,34 @@
+#!name=哔哩哔哩
+#!desc=Zika Bilibili 去广告：开屏广告、首页推荐广告、首页 Banner、新内容提示、后台切前台闪屏、直播间 Banner、直播商品推荐、商品悬浮窗、购物车、活动卡片、人气榜引导、直播间推广组件、特定推广图片、直播网页广告及干扰内容
+
+[URL Rewrite]
+https?://app.bilibili.com/x/v2/splash/show - reject
+https://api.live.bilibili.com/xlive/app-ucenter/v2/playTogether/GetPlayTogetherUserAnchorInfoV2 - reject
+https://api.live.bilibili.com/xlive/app-ucenter/v2/playTogether/PlayTogetherServiceCardDetail - reject
+https://i1.hdslb.com/bfs/activity-plat/static/9bdd988aed64a23976d6d5494533a450/vBISHozSu0.png - reject
+https://i2.hdslb.com/bfs/activity-plat/static/9bdd988aed64a23976d6d5494533a450/vBISHozSu0.png - reject
+
+[Body Rewrite]
+^https?://app.bilibili.com/x/v2/feed/index.*$ response-jq if .data.items!=null then .data.items |= map(select(.card_type!="banner_ipad_v8")) end
+^https?://app.bilibili.com/x/v2/feed/index.*$ response-jq if .data.items!=null then .data.items |= map(select(.card_goto!="ad_web_s")) end
+https?://app.bilibili.com/x/v2/splash/list response-jq .data={}
+https://api.live.bilibili.com/xlive/play-interface/widgetService/GetWidgetBannerList response-jq .data={}
+https://api.live.bilibili.com/xlive/e-commerce-interface/v1/ecommerce-user/get_shopping_info response-jq .data.recommend_card_detail={}
+https://api.live.bilibili.com/xlive/e-commerce-interface/v1/ecommerce-user/get_shopping_info response-jq .data.h5jump_popup=[]
+https://api.live.bilibili.com/xlive/e-commerce-interface/v1/ecommerce-user/get_shopping_info response-jq .data.selected_goods={}
+https://api.live.bilibili.com/xlive/e-commerce-interface/v1/ecommerce-user/get_shopping_info response-jq .data.bubbles_detail={}
+https://api.live.bilibili.com/xlive/e-commerce-interface/v1/ecommerce-user/get_shopping_info response-jq .data.shopping_card_detail={}
+https://api.live.bilibili.com/xlive/e-commerce-interface/v1/ecommerce-user/get_shopping_cart_list response-jq .data.goods_list=[]
+https://api.live.bilibili.com/xlive/e-commerce-interface/v1/ecommerce-user/get_shopping_cart_list response-jq .data.has_next_page=false
+https://api.live.bilibili.com/xlive/e-commerce-interface/v1/ecommerce-user/get_shopping_cart_list response-jq .data.introduce_goods=null
+https://api.live.bilibili.com/xlive/app-room/v1/index/getInfoByRoom response-jq .data.activity_banner_info={}
+https://api.live.bilibili.com/xlive/app-room/v1/index/getInfoByRoom response-jq .data.function_card=null
+https://api.live.bilibili.com/xlive/app-room/v1/index/getInfoByRoom response-jq .data.multi_view_info={}
+https://api.live.bilibili.com/xlive/app-room/v1/index/getInfoByUser response-jq .data.popular_rank_guide_card={}
+https://app.bilibili.com/x/v2/feed/index response-jq .data.config.toast=null
+
+[Script]
+bilibili = type=http-response, pattern=https://live.bilibili.com/\d+, requires-body=true, timeout=10, script-path=https://raw.githubusercontent.com/iZikaLi/-Clash-config/main/Clash/Scripts/bilibili-live.js
+
+[MITM]
+hostname = %APPEND% app.bilibili.com, api.live.bilibili.com, i1.hdslb.com, i2.hdslb.com, www.bilibili.com, m.bilibili.com, bilibili.com, live.bilibili.com

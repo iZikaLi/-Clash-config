@@ -1,0 +1,8 @@
+#!name=X（Twitter）综合去广告 · Zika
+#!desc=Zika 自维护的 X 去广告规则。仅适用于浏览器 / PWA 打开的 x.com：过滤主页时间线响应中的推广条目。原生 App 存在证书锁定，本覆写对其无效
+
+[Body Rewrite]
+^https:\/\/x\.com\/i\/api\/graphql\/[^\/]+\/(?:HomeTimeline|HomeLatestTimeline)(?:\?.*)?$ response-jq if .data.home.home_timeline_urt.instructions then .data.home.home_timeline_urt.instructions |= map(if .entries then .entries |= map(select((.entryId | startswith("promoted") | not) and (.content.itemContent.promotedMetadata == null))) else . end) else . end
+
+[MITM]
+hostname = %APPEND% x.com

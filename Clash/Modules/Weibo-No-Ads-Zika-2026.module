@@ -1,0 +1,23 @@
+#!name=微博综合去广告 · Zika 2026
+#!desc=Zika 自维护的微博 2026 去广告规则｜开屏优先
+
+[URL Rewrite]
+^https:\/\/sdkapp\.uve\.weibo\.com\/interface\/sdk\/sdkad\.php(?:\?.*)?$ - reject-dict
+^https:\/\/bootpreload\.uve\.weibo\.com\/v[12]\/ad\/preload(?:\?.*)?$ - reject-dict
+^https:\/\/bootrealtime\.uve\.weibo\.com\/v[23]\/ad\/realtime(?:\?.*)?$ - reject-dict
+^https:\/\/wbapp\.uve\.weibo\.com\/preload\/get_ad(?:\?.*)?$ - reject-dict
+^https:\/\/wbapp\.uve\.weibo\.com\/wbapplua\/wbpullad\.lua(?:\?.*)?$ - reject-dict
+^https:\/\/sdkapp\.uve\.weibo\.com\/interface\/sdk\/sdkconfig\.php(?:\?.*)?$ - reject
+^https:\/\/sdkapp\.uve\.weibo\.com\/interface\/sdk\/get-lbs-cell-info\.php(?:\?.*)?$ - reject
+^https:\/\/card\.weibo\.com\/article\/m\/aj\/(?:reward|uvead)(?:\?.*)?$ - reject-dict
+^https:\/\/weibo\.com\/ttarticle\/x\/m\/aj\/(?:reward|uvead)(?:\?.*)?$ - reject-dict
+^https:\/\/api\.weibo\.cn\/2\/ug\/checkin\/list(?:\?.*)?$ - reject-dict
+^https:\/\/api\.weibo\.cn\/2\/push\/daily(?:\?.*)?$ - reject-dict
+^https:\/\/api\.weibo\.cn\/2\/!\/live\/media_homelist(?:\?.*)?$ - reject-dict
+^https:\/\/(?:[^\/]+\.)?biz\.weibo\.com\/.*$ - reject
+^https:\/\/adimg\.uve\.weibo\.com\/.*$ - reject
+^https:\/\/(?:[^\/]+\.)?alitui\.weibo\.com(?:\.cn)?\/.*$ - reject
+^https:\/\/[^\/]*\.uve\.weibo\.com\/.*(?:ad|ads|advert|promotion).*$ - reject
+
+[MITM]
+hostname = %APPEND% sdkapp.uve.weibo.com, wbapp.uve.weibo.com, bootpreload.uve.weibo.com, bootrealtime.uve.weibo.com, api.weibo.cn, mapi.weibo.com, card.weibo.com, weibo.com, biz.weibo.com, adimg.uve.weibo.com, alitui.weibo.com, alitui.weibo.cn

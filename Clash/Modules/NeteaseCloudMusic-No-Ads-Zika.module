@@ -1,0 +1,9 @@
+#!name=网易云音乐综合去广告 · Zika
+#!desc=Zika 自维护的网易云音乐广告拦截规则
+
+[URL Rewrite]
+^https?:\/\/ad-effect\.music\.163\.com\/ad\/action(?:\?.*)?$ - reject
+^https?:\/\/ad-effect\.music\.163\.com\/ad\/action\/.*$ - reject
+
+[MITM]
+hostname = %APPEND% ad-effect.music.163.com

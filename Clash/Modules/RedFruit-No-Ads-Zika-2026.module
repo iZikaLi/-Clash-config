@@ -1,0 +1,29 @@
+#!name=红果短剧综合去广告 · Zika 2026
+#!desc=Zika 自维护的红果短剧广告过滤规则｜开屏、插播、全屏、信息流及广告回传｜2026
+
+[URL Rewrite]
+^https:\/\/[^\/]+\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/get_ads\/.*$ - reject-dict
+^https:\/\/[^\/]+\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/settings\/.*$ - reject-dict
+^https:\/\/[^\/]+\.pglstatp-toutiao\.com\/.+\/toutiao\.mp4(?:\?.*)?$ - reject
+^https:\/\/[^\/]+\.(?:pglstatp-toutiao|pstatp)\.com\/(?:obj|img)\/(?:ad-app-package|ad)\/.*$ - reject
+^https:\/\/[^\/]+\.pstatp\.com\/obj\/ad-pattern\/renderer(?:\/.*)?$ - reject
+^https:\/\/[^\/]+\.(?:pglstatp-toutiao|pstatp)\.com\/obj\/(?:ad|img\/ad)\/.*$ - reject
+^https:\/\/[^\/]+\.(?:pglstatp-toutiao|pstatp)\.com\/.*\/(?:ad|ads|advert|advertisement)\/.*\.mp4(?:\?.*)?$ - reject
+^https:\/\/(?:i|i-lq)\.snssdk\.com\/api\/ad\/.*$ - reject-dict
+^https:\/\/(?:i|i-lq)\.snssdk\.com\/.*\/(?:ad|ads|advert|advertisement)\/.*$ - reject-dict
+^https:\/\/mcs\.snssdk\.com\/.*$ - reject
+^https:\/\/tnc3-alisc1\.snssdk\.com\/.*$ - reject
+^https:\/\/tnc3-aliec2\.snssdk\.com\/.*$ - reject
+^https:\/\/security-lq\.snssdk\.com\/.*$ - reject
+^https:\/\/is\.snssdk\.com\/.*$ - reject
+^https:\/\/[^\/]*zijieapi\.com\/.*$ - reject
+^https:\/\/p6-ad-sign\.byteimg\.com\/.*$ - reject
+^https:\/\/p9-ad-sign\.byteimg\.com\/.*$ - reject
+^https:\/\/[^\/]+\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/stats\/.*$ - reject
+^https:\/\/activity-ag\.awemeughun\.com\/.*$ - reject
+^https:\/\/dig\.bdurl\.net\/.*$ - reject
+^https:\/\/[^\/]+\.pstatp\.com\/bytecom\/resource\/track_log\/src\/.*$ - reject
+^https:\/\/[^\/]+\.pstatp\.com\/obj\/mosaic-legacy\/.*\?from=ad.*$ - reject
+
+[MITM]
+hostname = %APPEND% *.pangolin-sdk-toutiao.com, *.pglstatp-toutiao.com, *.pstatp.com, *.byteimg.com, i.snssdk.com, i-lq.snssdk.com, is.snssdk.com, mcs.snssdk.com, security-lq.snssdk.com, tnc3-alisc1.snssdk.com, tnc3-aliec2.snssdk.com, activity-ag.awemeughun.com, dig.bdurl.net, *.zijieapi.com, p6-ad-sign.byteimg.com, p9-ad-sign.byteimg.com

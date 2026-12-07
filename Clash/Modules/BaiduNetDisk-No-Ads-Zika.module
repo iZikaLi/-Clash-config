@@ -1,0 +1,19 @@
+#!name=百度网盘综合去广告 · Zika
+#!desc=Zika 自维护的百度网盘去广告规则｜2026
+
+[URL Rewrite]
+^https?:\/\/pan\.baidu\.com\/.*(?:splashMode|splashSchedule)(?:[/?&].*)?$ - reject-dict
+^https?:\/\/pan\.baidu\.com\/.*(?:splash|startup|launch)[^/]*(?:[/?&].*)?$ - reject-dict
+^https?:\/\/pan\.baidu\.com\/rest\/\d+\.\d+\/pcs\/adv(?:\?.*)?$ - reject-dict
+^https?:\/\/pan\.baidu\.com\/act\/api\/activityentry(?:\?.*)?$ - reject-dict
+^https?:\/\/pan\.baidu\.com\/act\/v2\/welfare\/list(?:\?.*)?$ - reject-dict
+^https?:\/\/pan\.baidu\.com\/rest\/2\.0\/membership\/user\?method=gamecenter(?:&.*)?$ - reject-dict
+^https?:\/\/mobads\.baidu\.com\/.*$ - reject
+^https?:\/\/mobads-logs\.baidu\.com\/.*$ - reject
+^https?:\/\/wn\.pos\.baidu\.com\/.*$ - reject
+^https?:\/\/bgg\.baidu\.com\/.*$ - reject
+^https?:\/\/als\.baidu\.com\/.*$ - reject
+^https?:\/\/cpro\.baidustatic\.com\/.*$ - reject
+
+[MITM]
+hostname = %APPEND% pan.baidu.com, mobads.baidu.com, mobads-logs.baidu.com, cpro.baidustatic.com, wn.pos.baidu.com, bgg.baidu.com, als.baidu.com

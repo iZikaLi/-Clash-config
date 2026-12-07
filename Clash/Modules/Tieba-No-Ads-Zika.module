@@ -1,0 +1,15 @@
+#!name=百度贴吧综合去广告 · Zika
+#!desc=Zika 自维护的百度贴吧 2026 去广告规则，优先处理开屏、Feed 广告及明确广告请求
+
+[URL Rewrite]
+^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/s\/splashSchedule(?:\?.*)?$ - reject-dict
+^https?:\/\/[^\/]+\/c\/s\/splashSchedule(?:\?.*)?$ - reject-dict
+^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/f\/ad\/getFeedAd(?:\?.*)?$ - reject-dict
+^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/c\/f\/forum\/getAdInfo(?:\?.*)?$ - reject-dict
+^https?:\/\/afd\.baidu\.com\/.*$ - reject
+^https?:\/\/mobads\.baidu\.com\/.*$ - reject
+^https?:\/\/(?:tiebac|c\.tieba)\.baidu\.com\/.*(?:tiebaads|\/ad\/).* - reject
+^https?:\/\/[^\/]+\/.*splash.*\.(?:jpg|jpeg|png|webp|gif|mp4)(?:\?.*)?$ - reject
+
+[MITM]
+hostname = %APPEND% tiebac.baidu.com, c.tieba.baidu.com, tieba.baidu.com, afd.baidu.com, mobads.baidu.com

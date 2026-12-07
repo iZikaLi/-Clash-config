@@ -1,0 +1,12 @@
+#!name=Reddit 综合去广告 · Zika
+#!desc=Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中 promoted 标记的推广帖，并拦截第一方追踪上报。GraphQL 形态的信息流不在本覆写覆盖内
+
+[URL Rewrite]
+^https?:\/\/alb\.reddit\.com\/.*$ - reject
+
+[Body Rewrite]
+^https:\/\/oauth\.reddit\.com\/(?:hot|best|new|top|rising|controversial)?(?:\?.*)?$ response-jq if .data.children then .data.children |= map(select(.data.promoted != true)) end
+^https:\/\/oauth\.reddit\.com\/r\/[^\/]+\/(?:hot|new|top|rising|controversial)(?:[/?].*)?$ response-jq if .data.children then .data.children |= map(select(.data.promoted != true)) end
+
+[MITM]
+hostname = %APPEND% oauth.reddit.com, alb.reddit.com

@@ -1,0 +1,12 @@
+#!name=豆瓣综合去广告 · Zika
+#!desc=Zika 自维护的豆瓣去广告规则，拦截已确认的广告请求，尽量避免影响正常内容、评论、电影及小组功能
+
+[URL Rewrite]
+^https?:\/\/api\.douban\.com\/v2\/app_ads\/(?:\?.*)?$ - reject
+^https?:\/\/frodo\.douban\.com\/api\/v2\/erebor\/free_ad(?:\?.*)?$ - reject
+^https?:\/\/opehs\.tanx\.com\/japi(?:\?.*)?$ - reject
+^https?:\/\/sdk-config\.tanx\.com\/.*$ - reject
+^https?:\/\/dsp-x\.jd\.com\/adx\/sdk(?:\?.*)?$ - reject
+
+[MITM]
+hostname = %APPEND% api.douban.com, frodo.douban.com, opehs.tanx.com, sdk-config.tanx.com, dsp-x.jd.com

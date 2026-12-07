@@ -1,0 +1,27 @@
+#!name=汽水音乐
+#!desc=Zika 汽水音乐去广告：视频广告、通用广告、位置请求、广告弹窗、TAGS 推荐、我的页面推广、会员免费听整月提示、热门搜索、搜索界面活动、音乐流推广、DNS 请求、广告回传、广告素材
+
+[URL Rewrite]
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/media_ads(?:\?.*)?$ - reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/ads(?:\?.*)?$ - reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/location\/info(?:\?.*)?$ - reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/commerce(?:\?.*)?$ - reject-200
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/hashtag\/recommend(?:\?.*)?$ - reject-200
+^https:\/\/tnc.*zijieapi\.com\/get_domains(?:\?.*)?$ - reject-200
+^https:\/\/p6-ad-sign\.byteimg\.com\/.*$ - reject
+^https:\/\/p9-ad-sign\.byteimg\.com\/.*$ - reject
+^https:\/\/activity-ag\.awemeughun\.com\/.*$ - reject
+^https:\/\/[^\/]+\.qishui\.douyin\.com\/.*\/(?:ad|ads)\/.*(?:report|track|stats|log).*$ - reject
+^https:\/\/[^\/]+\.qishui\.douyin\.com\/.*\/(?:ad|ads|advert|advertisement|commercial)\/.*$ - reject-dict
+^https:\/\/[^\/]+\.qishui\.douyin\.com\/.*\/(?:player|play)\/.*(?:ad|ads|advert|promotion).*$ - reject-dict
+^https:\/\/[^\/]+\.qishui\.douyin\.com\/.*\/(?:feed|recommend|home)\/.*(?:ad|ads|advert|promotion).*$ - reject-dict
+
+[Body Rewrite]
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/me\?.*$ response-jq del(.reward_ad_banner)
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/card(?:\?.*)?$ response-jq del(.preview_guide)
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/search-block(?:\?.*)?$ response-jq del(.search_chart_block)
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/activities(?:\?.*)?$ response-jq del(.activity_map)
+^https:\/\/[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+){1,3}\/luna\/feed\/song-tab(?:\?.*)?$ response-jq if .items!=null then .items |= map(select(.type == "track")) end
+
+[MITM]
+hostname = %APPEND% beta-luna.douyin.com, api.qishui.com, tnc*.zijieapi.com, *.qishui.douyin.com, music-api.douyin.com, i.snssdk.com, i-lq.snssdk.com, mcs.snssdk.com, activity-ag.awemeughun.com, p6-ad-sign.byteimg.com, p9-ad-sign.byteimg.com

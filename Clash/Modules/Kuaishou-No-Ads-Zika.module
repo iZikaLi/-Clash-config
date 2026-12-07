@@ -1,0 +1,11 @@
+#!name=快手综合去广告 · Zika
+#!desc=Zika 自维护的快手去广告规则，拦截明确广告请求及广告素材，避免影响正常视频、直播与内容加载
+
+[URL Rewrite]
+^https?:\/\/[^\/]*kuaishou[^\/]*\/.*(?:\/|_)(?:ad|ads|advert|advertise)(?:\/|[?&]|$).*$ - reject
+^https?:\/\/[^\/]+\/.*(?:splash|startup|launch).*(?:ad|advert).*$ - reject
+^https?:\/\/[^\/]+\/.*\/(?:ad|ads|advert|advertise)\/.*\.(?:jpg|jpeg|png|webp|gif|mp4)(?:\?.*)?$ - reject
+^https?:\/\/[^\/]+\/.*(?:^|[\/_-])(?:ad|ads|advert|advertise)[_-].*\.(?:jpg|jpeg|png|webp|gif|mp4)(?:\?.*)?$ - reject
+
+[MITM]
+hostname = %APPEND% api-access.pangolin-sdk-toutiao.com, is.snssdk.com, i.snssdk.com, mi.gdt.qq.com, sdk.e.qq.com, pgdt.gtimg.com
